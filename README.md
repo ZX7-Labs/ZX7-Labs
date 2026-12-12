@@ -4,7 +4,7 @@
 
 ### Explore boldly. Engineer precisely.
 
-**ZX7 Labs** is an independent technology lab exploring intelligent systems, software engineering, and creative technology.
+**QUALITY** is an independent technology lab exploring intelligent systems, software engineering, and creative technology.
 
 We approach ambitious ideas from first principles, turn promising directions into working systems, and let evidence guide what comes next.
 
