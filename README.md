@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/zx7-labs-original.png" width="100%" alt="QUALITY— the full black wordmark and Z symbol on a white background" />
+<img src="assets/QUALITY-original.png" width="100%" alt="QUALITY— the full black wordmark and Z symbol on a white background" />
 
 ### Explore boldly. Engineer precisely.
 
