@@ -1,20 +1,16 @@
-# Where did the run first go wrong?
+<h1 align="center">Forklight</h1>
+<p align="center"><em>Where did the two runs diverge?</em></p>
 
-I’m Shubham Verma. I work on tools for understanding how AI systems behave over time.
+I build small tools to trace how AI agents make decisions.
 
-Two runs can end with the same wrong answer for different reasons. In one, the model picked the wrong tool. In the other, it picked the right tool and ignored what came back. I want to see the exact step where those paths split.
+Imagine two agents looking up a train. Both say it leaves at 9:00. Both are wrong.
 
-### What I’m working on
+| | Run A | Run B |
+| --- | --- | --- |
+| Timetable opened | Yesterday’s | Today’s |
+| Departure listed | 9:00 | 9:30 |
+| Answer given | 9:00 | 9:00 |
 
-How little do we need to record during a run to explain a failure later? I’m exploring how small, independent checks can catch a change in behavior while keeping the cost of monitoring low.
+One agent opened the wrong timetable. The other ignored the right one. A score gives them both zero. A trace tells you what to fix.
 
-### Open experiments
-
-**[Runtime Assurance Lab](https://github.com/ZX7-Labs/runtime-assurance-lab)**  
-Can an independent check tell when a workload report disagrees with the plan? The [offline tests](https://github.com/ZX7-Labs/runtime-assurance-lab/blob/main/docs/CLAIMS_AND_BASELINES.md) cover simulated cases. Live GPU behavior is still an open question.
-
-**[ProcureLens](https://github.com/ZX7-Labs/ProcureLens-Explainable-Federal-Procurement-Anomaly-Intelligence)**  
-A contract can look expensive in one group and ordinary in another. The [comparison method](https://github.com/ZX7-Labs/ProcureLens-Explainable-Federal-Procurement-Anomaly-Intelligence/blob/main/docs/methodology.md) shows which federal awards count as peers and why that choice matters.
-
-**[Editable 3D scenes](https://github.com/ZX7-Labs/Zx7-creative-studio-)**  
-A render is only one view of a scene. The [Blender workflow](https://github.com/ZX7-Labs/Zx7-creative-studio-/blob/main/docs/architecture.md) keeps the scene editable so you can move a light, change the camera, or pick up an interrupted job.
+**My current question** is how little an agent needs to record for someone else to spot that difference.
