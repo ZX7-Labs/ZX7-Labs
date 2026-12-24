@@ -1,42 +1,20 @@
-<p align="center">
-  <img src="assets/zx7-labs-original.png" width="300" alt="ZX7 Labs" />
-</p>
+# Where did the run first go wrong?
 
-<h1 align="center">Shubham Verma</h1>
-<p align="center">Creative tools &nbsp;·&nbsp; Data analysis &nbsp;·&nbsp; AI reliability</p>
+I’m Shubham Verma. I work on tools for understanding how AI systems behave over time.
 
-I build software at **ZX7 Labs** around one question.
+Two runs can end with the same wrong answer for different reasons. In one, the model picked the wrong tool. In the other, it picked the right tool and ignored what came back. I want to see the exact step where those paths split.
 
-> **What can you do after you get a result?**
+### What I’m working on
 
-A render should come with a scene you can edit. An anomaly score should come with a comparison you can inspect. And a claim about an AI system should come with a test you can repeat.
+How little do we need to record during a run to explain a failure later? I’m exploring how small, independent checks can catch a change in behavior while keeping the cost of monitoring low.
 
-## Selected work
+### Open experiments
 
-### [ZX7 BODY](https://github.com/ZX7-Labs/Zx7-creative-studio-)
+**[Runtime Assurance Lab](https://github.com/ZX7-Labs/runtime-assurance-lab)**  
+Can an independent check tell when a workload report disagrees with the plan? The [offline tests](https://github.com/ZX7-Labs/runtime-assurance-lab/blob/main/docs/CLAIMS_AND_BASELINES.md) cover simulated cases. Live GPU behavior is still an open question.
 
-**What if you want to change the lighting after the render?**
+**[ProcureLens](https://github.com/ZX7-Labs/ProcureLens-Explainable-Federal-Procurement-Anomaly-Intelligence)**  
+A contract can look expensive in one group and ordinary in another. The [comparison method](https://github.com/ZX7-Labs/ProcureLens-Explainable-Federal-Procurement-Anomaly-Intelligence/blob/main/docs/methodology.md) shows which federal awards count as peers and why that choice matters.
 
-ZX7 BODY creates editable Blender projects. Reopen the scene, move a light and render it again. You can also resume interrupted jobs.
-
-[Explore the Blender workflow →](https://github.com/ZX7-Labs/Zx7-creative-studio-/blob/main/docs/architecture.md)
-
-### [ProcureLens](https://github.com/ZX7-Labs/ProcureLens-Explainable-Federal-Procurement-Anomaly-Intelligence)
-
-**Why did this federal contract stand out?**
-
-ProcureLens compares a US federal procurement transaction with similar awards. Reviewers can inspect the differences and decide what deserves a closer look. A flag alone doesn’t establish fraud.
-
-[See how ProcureLens selects comparisons →](https://github.com/ZX7-Labs/ProcureLens-Explainable-Federal-Procurement-Anomaly-Intelligence/blob/main/docs/methodology.md)
-
-### [Runtime Assurance Lab](https://github.com/ZX7-Labs/runtime-assurance-lab)
-
-**Did the reported AI workload match the plan?**
-
-This offline experiment tests whether an independent check can spot a mismatch between a workload plan and a collector’s report. The tests run on CPUs. Live GPU validation is still open.
-
-[Review the tests and their limits →](https://github.com/ZX7-Labs/runtime-assurance-lab/blob/main/docs/CLAIMS_AND_BASELINES.md)
-
----
-
-[Browse all public repositories →](https://github.com/ZX7-Labs?tab=repositories)
+**[Editable 3D scenes](https://github.com/ZX7-Labs/Zx7-creative-studio-)**  
+A render is only one view of a scene. The [Blender workflow](https://github.com/ZX7-Labs/Zx7-creative-studio-/blob/main/docs/architecture.md) keeps the scene editable so you can move a light, change the camera, or pick up an interrupted job.
