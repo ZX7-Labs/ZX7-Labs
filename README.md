@@ -1,32 +1,41 @@
 <p align="center">
-  <img src="assets/zx7-labs-original.png" width="420" alt="ZX7 Labs" />
+  <img src="assets/zx7-labs-original.png" width="300" alt="ZX7 Labs" />
 </p>
 
-# Shubham Verma
+<h1 align="center">Shubham Verma</h1>
+<p align="center">Creative tools &nbsp;·&nbsp; Data analysis &nbsp;·&nbsp; AI reliability</p>
 
-I build creative tools, data analysis software and experiments in AI reliability at **ZX7 Labs**.
+I build software at **ZX7 Labs** around one question.
 
-One question connects my projects: **what can you inspect or change after the software gives you a result?** In my work, that might mean reopening a 3D scene, tracing an anomaly score back to the data, or testing a claim about an AI workload.
+> **What can you do after you get a result?**
+
+A render should come with a scene you can edit. An anomaly score should come with a comparison you can inspect. And a claim about an AI system should come with a test you can repeat.
 
 ## Selected work
 
-### [ZX7 BODY](https://github.com/ZX7-Labs/Zx7-creative-studio-) · Creative tools
+### [ZX7 BODY](https://github.com/ZX7-Labs/Zx7-creative-studio-)
 
-An AI-assisted creative workspace that produces editable Blender projects. You can change the scene, render it again and resume interrupted jobs.
+**What if you want to change the lighting after the render?**
 
-[Explore the architecture →](https://github.com/ZX7-Labs/Zx7-creative-studio-/blob/main/docs/architecture.md)
+ZX7 BODY creates editable Blender projects. Reopen the scene, move a light and render it again. You can also resume interrupted jobs.
 
-### [ProcureLens](https://github.com/ZX7-Labs/ProcureLens-Explainable-Federal-Procurement-Anomaly-Intelligence) · Data analysis
+[Explore the Blender workflow →](https://github.com/ZX7-Labs/Zx7-creative-studio-/blob/main/docs/architecture.md)
 
-What makes a federal contract stand out? ProcureLens compares US procurement transactions with similar awards and shows reviewers why a record deserves a closer look.
+### [ProcureLens](https://github.com/ZX7-Labs/ProcureLens-Explainable-Federal-Procurement-Anomaly-Intelligence)
 
-[See how comparisons work →](https://github.com/ZX7-Labs/ProcureLens-Explainable-Federal-Procurement-Anomaly-Intelligence/blob/main/docs/methodology.md)
+**Why did this federal contract stand out?**
 
-### [Runtime Assurance Lab](https://github.com/ZX7-Labs/runtime-assurance-lab) · AI research
+ProcureLens compares a US federal procurement transaction with similar awards. Reviewers can inspect the differences and decide what deserves a closer look. A flag alone doesn’t establish fraud.
 
-This experiment tests whether an independent check can catch differences between a planned AI workload and what a collector reports. The prototype runs offline. It hasn’t been validated on live GPUs.
+[See how ProcureLens selects comparisons →](https://github.com/ZX7-Labs/ProcureLens-Explainable-Federal-Procurement-Anomaly-Intelligence/blob/main/docs/methodology.md)
 
-[Read the evidence and limitations →](https://github.com/ZX7-Labs/runtime-assurance-lab/blob/main/docs/CLAIMS_AND_BASELINES.md)
+### [Runtime Assurance Lab](https://github.com/ZX7-Labs/runtime-assurance-lab)
+
+**Did the reported AI workload match the plan?**
+
+This offline experiment tests whether an independent check can spot a mismatch between a workload plan and a collector’s report. The tests run on CPUs. Live GPU validation is still open.
+
+[Review the tests and their limits →](https://github.com/ZX7-Labs/runtime-assurance-lab/blob/main/docs/CLAIMS_AND_BASELINES.md)
 
 ---
 
